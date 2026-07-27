@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =========================
+         BASIC META
+    ========================== -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Media Resource Center Booking Portal - Gayatri Vidya Parishad College of Engineering (Autonomous)">
+
+    <meta name="keywords"
+          content="MRC,GVP,GVPCE,Booking Portal,Media Resource Center">
+
+    <meta name="author"
+          content="Gayatri Vidya Parishad College of Engineering">
+
+    <meta name="theme-color"
+          content="#000000">
+
+    <title>
+        MRC Booking Portal | Gayatri Vidya Parishad College of Engineering (A)
+    </title>
+
+    <!-- =========================
+         GOOGLE FONT
+    ========================== -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- =========================
+         ICON
+    ========================== -->
+
+    <link rel="icon"
+          href="images/gvp-logo.png">
+
+    <!-- =========================
+         CSS
+    ========================== -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<!-- ===========================================
+        GLOBAL BACKGROUND
+=========================================== -->
+
+<div id="background">
+
+    <canvas id="bgCanvas"></canvas>
+
+    <div class="noise"></div>
+
+    <div class="gradient-1"></div>
+
+    <div class="gradient-2"></div>
+
+</div>
+
+<!-- ===========================================
+        CINEMATIC INTRO
+=========================================== -->
+
+<section id="intro">
+
+    <div class="intro-bg"></div>
+
+    <div class="intro-content">
+
+        <div class="logo-ring">
+            <img src="images/gvp-logo.png" alt="GVP Logo">
+        </div>
+
+        <span class="college">
+            GAYATRI VIDYA PARISHAD
+        </span>
+
+        <h1 class="intro-title">
+            <span>MEDIA</span>
+            <span>RESOURCE</span>
+            <span>CENTER</span>
+        </h1>
+
+        <p class="tagline">
+            Capture • Create • Inspire
+        </p>
+
+        <div class="loading-line">
+            <div class="loading-fill"></div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================
+        WEBSITE
+=========================================== -->
+
+<div id="app">
+    <!-- ===========================================
+                HEADER
+=========================================== -->
+
+<header id="header">
+
+    <div class="container">
+
+        <a href="#" class="logo">
+
+            <img src="images/gvp-logo.png"
+                 alt="GVP Logo">
+
+            <div class="logo-text">
+
+                <h2>MRC Portal</h2>
+
+                <span>Gayatri Vidya Parishad</span>
+
+            </div>
+
+        </a>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#facilities">Facilities</a></li>
+
+                <li><a href="#booking">Booking</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <button class="nav-btn">
+            Book Now
+        </button>
+
+    </div>
+
+</header>
+
+<!-- ===========================================
+                HERO SECTION
+=========================================== -->
+
+<section id="home" class="hero">
+
+    <div class="hero-left">
+
+        <span class="hero-tag">
+            ★ PROFESSIONAL RECORDING EXPERIENCE
+        </span>
+
+        <h1>
+
+            Create
+
+            <span>Podcasts</span>
+
+            <br>
+
+            Record
+
+            <span>Stories</span>
+
+            <br>
+
+            Inspire
+
+            <span>Millions</span>
+
+        </h1>
+
+        <p>
+
+            Reserve the Media Resource Center with an elegant,
+            seamless booking experience designed for students,
+            faculty members, and creative teams.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="primary-btn">
+
+                Book Studio
+
+            </button>
+
+            <button class="secondary-btn">
+
+                Explore Studio
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <div class="studio-card">
+
+            <div class="card-header">
+
+                <h3>Today's Availability</h3>
+
+                <span class="status available">
+
+                    ● Available
+
+                </span>
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="info">
+
+                    <h4>Operating Hours</h4>
+
+                    <p>09:00 AM – 05:00 PM</p>
+
+                </div>
+
+                <div class="info">
+
+                    <h4>Recording Studio</h4>
+
+                    <p>Ready for Booking</p>
+
+                </div>
+
+                <div class="info">
+
+                    <h4>Equipment</h4>
+
+                    <p>Podcast • Video • Photography</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================================
+                FACILITIES
+=========================================== -->
+
+<section id="facilities" class="facilities">
+
+    <div class="section-title">
+
+        <span>OUR FACILITIES</span>
+
+        <h2>Everything You Need to Create</h2>
+
+        <p>
+            A premium media space equipped for professional-quality
+            content creation.
+        </p>
+
+    </div>
+
+    <div class="facility-grid">
+
+        <div class="facility-card">
+            <div class="facility-icon">🎙️</div>
+            <h3>Podcast Studio</h3>
+            <p>Professional microphones, acoustic treatment, and crystal-clear audio recording.</p>
+        </div>
+
+        <div class="facility-card">
+            <div class="facility-icon">🎥</div>
+            <h3>Video Production</h3>
+            <p>High-quality lighting, cameras, and professional recording setup.</p>
+        </div>
+
+        <div class="facility-card">
+            <div class="facility-icon">📸</div>
+            <h3>Photography</h3>
+            <p>Dedicated photography area with premium lighting and backdrops.</p>
+        </div>
+
+        <div class="facility-card">
+            <div class="facility-icon">🎬</div>
+            <h3>Editing Suite</h3>
+            <p>Modern editing systems for video, audio, and digital content production.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================
+                STATS
+=========================================== -->
+
+<section class="stats">
+
+    <div class="stat-card">
+        <h2>1000+</h2>
+        <span>Bookings</span>
+    </div>
+
+    <div class="stat-card">
+        <h2>98%</h2>
+        <span>User Satisfaction</span>
+    </div>
+
+    <div class="stat-card">
+        <h2>24×7</h2>
+        <span>Online Access</span>
+    </div>
+
+    <div class="stat-card">
+        <h2>4</h2>
+        <span>Creative Spaces</span>
+    </div>
+
+</section>
+
+<!-- ===========================================
+                CTA
+=========================================== -->
+
+<section id="booking" class="cta">
+
+    <div class="cta-content">
+
+        <h2>Ready to Book the Studio?</h2>
+
+        <p>
+
+            Start your creative journey today with the
+            Media Resource Center.
+
+        </p>
+
+        <button id="startBooking">
+
+            Book Your Slot
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===========================================
+                FOOTER
+=========================================== -->
+
+<footer id="contact">
+
+    <div class="footer-content">
+
+        <div>
+
+            <img src="images/gvp-logo.png"
+                 alt="GVP Logo"
+                 class="footer-logo">
+
+            <h3>Media Resource Center</h3>
+
+            <p>
+
+                Gayatri Vidya Parishad College of Engineering
+                (Autonomous)
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <a href="#home">Home</a>
+            <a href="#facilities">Facilities</a>
+            <a href="#booking">Booking</a>
+
+        </div>
+
+        <div>
+
+            <h4>Contact</h4>
+
+            <p>Visakhapatnam, Andhra Pradesh</p>
+            <p>Media Resource Center</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 Media Resource Center | All Rights Reserved.
+
+    </div>
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
